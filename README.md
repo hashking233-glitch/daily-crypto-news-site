@@ -1,17 +1,32 @@
-# Quartz v5
+# 每日Crypto新闻
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+Quartz 5 static site for publishing the Obsidian folder:
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+```text
+C:\Users\32730\Documents\库吃库吃\每日Crypto新闻
+```
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+Only this public news folder is synced into the site. The rest of the Obsidian vault is not published.
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+## Local Commands
 
-## Sponsors
+Use Node.js 24+ and npm 11+.
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+```powershell
+npm run sync
+npm run build
+```
+
+The static output is generated into `public`.
+
+## Cloudflare Pages
+
+Recommended settings:
+
+- Framework preset: `None`
+- Build command: `npm run build`
+- Build output directory: `public`
+- Node version: `24`
+- Production branch: `v5`
+
+If Cloudflare assigns a different project URL, update `configuration.baseUrl` in `quartz.config.yaml`.

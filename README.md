@@ -19,6 +19,16 @@ npm run build
 
 The static output is generated into `public`.
 
+## GitHub Pages
+
+The repository is configured to deploy from the `v5` branch using GitHub Actions.
+
+Public URL:
+
+```text
+https://hashking233-glitch.github.io/daily-crypto-news-site/
+```
+
 ## Cloudflare Pages
 
 Recommended settings:
@@ -29,4 +39,4 @@ Recommended settings:
 - Node version: `24`
 - Production branch: `v5`
 
-If Cloudflare assigns a different project URL, update `configuration.baseUrl` in `quartz.config.yaml`.
+If Cloudflare is used later, update `configuration.baseUrl` in `quartz.config.yaml` to the Cloudflare Pages domain.

@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: null
   locale: zh-CN
-  baseUrl: daily-crypto-news.pages.dev
+  baseUrl: hashking233-glitch.github.io/daily-crypto-news-site
   ignorePatterns:
     - private
     - templates

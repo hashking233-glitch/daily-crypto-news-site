@@ -21,7 +21,7 @@ try {
     npm run build
   }
 
-  git add .node-version README.md package.json package-lock.json quartz.config.yaml quartz.lock.json content scripts
+  git add .github .node-version README.md package.json package-lock.json quartz.config.yaml quartz.lock.json content scripts
 
   git diff --cached --quiet
   if ($LASTEXITCODE -eq 0) {
